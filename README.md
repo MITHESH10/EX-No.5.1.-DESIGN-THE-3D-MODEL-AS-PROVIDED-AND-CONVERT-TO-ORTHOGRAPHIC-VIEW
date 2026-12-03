@@ -12,33 +12,46 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
-
-### STEP-2:
-Select sketch option and choose create sketch
-
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
-
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
-
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
-
-## OUTPUT
+PROCEDURE
+1.	Open Autodesk Fusion 360, create a new design and set the document units to millimetres (mm).
+2.	Select Create → Create Sketch 
+ 
 
 
-## RESULT:
-Thus, the given 3D model is converted into orthographic view.
+3.	Draw a circle of 50 mm diameter using the Circle tool.
+4.	Draw additional circles of 30 mm and 12 mm diameter and connect the circles using lines with tangent constraints.
+5.	Use the Mirror option to create symmetrical features wherever required.
+6.	Use the Trim option to remove unwanted sketch lines.
+7.	Use the Extrude option to provide the required thickness to the bracket.
+
+
+ 
+8.	Draw another circle of 20 mm diameter and use the Cut option to remove the material.
+
+ ![Uploading image.png…]()
+
+9.	Draw another circle of 30 mm diameter and use the Cut option with a depth of 6 mm.
+
+ ![Uploading image.png…]()
+
+
+ 
+10.	Give create sletch in xz plane and draw  a inclined line and form a triangle 
+11.	Give extrude ,with two side 4mm
+ ![Uploading image.png…]()
+
+12.	Save the completed 3D model using Ctrl + S.
+13.	Select Design → Drawing → From Design to create the drawing sheet.
+14.	Choose the drawing type as Manual and orientation as Landscape.
+![Uploading image.png…]()
+
+ 
+15.	Place the base view of the bracket on the drawing sheet.
+
+##OUTPUT
+![Uploading image.png…]()
+##result
+
+ 
 
 
