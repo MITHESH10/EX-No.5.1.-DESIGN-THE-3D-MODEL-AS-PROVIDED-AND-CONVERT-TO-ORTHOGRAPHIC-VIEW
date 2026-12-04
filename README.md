@@ -1,4 +1,4 @@
-<img width="769" height="507" alt="image" src="https://github.com/user-attachments/assets/b4a43e3e-cf3d-4ba0-9afd-b8a5a91c3fd8" /># EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
+# EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
 ## DATE:
 
 ## AIM: 
@@ -48,10 +48,10 @@ To create orthographic view of given 3D model
 
 OUTPUT
  
- 
-![Uploading image.png…]()
+
 
 RESULT
+
 Thus, the given isometric drawing of the bracket was successfully modelled in 3D and its orthographic views were drafted using Autodesk Fusion 360.
 
 
